@@ -1,0 +1,31 @@
+{
+ "id": "w286",
+ "repo": "shikikusabanashitaekokinshuwakakan",
+ "repository": "https://github.com/boku-kai/shikikusabanashitaekokinshuwakakan",
+ "title": "四季草花下絵古今集和歌巻",
+ "writer": "本阿弥光悦",
+ "script": "仮名",
+ "era": "江戸初期",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E4%BF%B5%E5%B1%8B%E5%AE%97%E9%81%94%E4%B8%8B%E7%B5%B5%E3%83%BB%E6%9C%AC%E9%98%BF%E5%BC%A5%E5%85%89%E6%82%A6%E6%9B%B8%E3%80%8A%E5%9B%9B%E5%AD%A3%E8%8D%89%E8%8A%B1%E4%B8%8B%E7%B5%B5%E5%8F%A4%E4%BB%8A%E9%9B%86%E5%92%8C%E6%AD%8C%E5%B7%BB%E3%80%8B17%E4%B8%96%E7%B4%80%E5%88%9D%E3%82%81%E3%80%81%E7%95%A0%E5%B1%B1%E8%A8%98%E5%BF%B5%E9%A4%A8.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/3/3c/%E4%BF%B5%E5%B1%8B%E5%AE%97%E9%81%94%E4%B8%8B%E7%B5%B5%E3%83%BB%E6%9C%AC%E9%98%BF%E5%BC%A5%E5%85%89%E6%82%A6%E6%9B%B8%E3%80%8A%E5%9B%9B%E5%AD%A3%E8%8D%89%E8%8A%B1%E4%B8%8B%E7%B5%B5%E5%8F%A4%E4%BB%8A%E9%9B%86%E5%92%8C%E6%AD%8C%E5%B7%BB%E3%80%8B17%E4%B8%96%E7%B4%80%E5%88%9D%E3%82%81%E3%80%81%E7%95%A0%E5%B1%B1%E8%A8%98%E5%BF%B5%E9%A4%A8.jpg",
+   "width": 2110,
+   "height": 438,
+   "license": "Public domain",
+   "artist": "Tawara Sōtatsu / Honami Kōetsu",
+   "credit": "https://souda-kyoto.jp/plan/hatakeyama/index.html",
+   "description": "部分",
+   "date": "17世紀初め・江戸時代"
+  }
+ ],
+ "books": []
+}
